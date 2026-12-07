@@ -57,13 +57,12 @@ export default function Home() {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-lg overflow-hidden shadow-2xl border-4 border-white">
                 <img
-                  src="https://cpimg.tistatic.com/10662590/b/4/Ruby-Red-Granite-Slab..jpg"
+                  src="/images/about-showroom.jpg"
                   alt="Kovai Marbles and Granites Coimbatore Showroom"
                   className="w-full h-[400px] object-cover"
                 />
-                <div className="absolute inset-0 bg-stone-900/30" />
-                <div className="absolute bottom-6 left-6 right-6 bg-stone-950/90 backdrop-blur-sm p-4 text-white border-l-4 border-amber-600">
-                  <p className="text-amber-400 font-bold text-xs uppercase tracking-widest">Coimbatore, Tamil Nadu</p>
+                <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm p-4 text-stone-900 border-l-4 border-amber-700 shadow-lg">
+                  <p className="text-amber-700 font-bold text-xs uppercase tracking-widest">Coimbatore, Tamil Nadu</p>
                   <p className="font-semibold text-sm mt-0.5">Wholesale, Retail & Bulk Supply Across South India</p>
                 </div>
               </div>

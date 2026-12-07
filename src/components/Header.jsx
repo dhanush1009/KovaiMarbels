@@ -55,9 +55,9 @@ export default function Header() {
         <div className="max-w-7xl mx-auto flex justify-between items-center text-sm">
           <span className="hidden md:block text-stone-300">Premium Marble, Granite & Tile Supplier in Coimbatore</span>
           <div className="flex items-center gap-4">
-            <a href="tel:+917313726756" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
+            <a href="tel:+9193442 33925" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
               <Phone size={13} />
-              <span>+91 73137 26756</span>
+              <span>+91  93442 33925</span>
             </a>
             <a href="tel:+919363102142" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
               <Phone size={13} />

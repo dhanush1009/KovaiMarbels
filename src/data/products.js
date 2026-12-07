@@ -8,10 +8,10 @@ export const products = [
     name: 'S White Polished Granite Slab',
     slug: 's-white-polished-granite-slab',
     category: 'granite',
-    image: '/images/s-white.jpg',
+    image: '/images/s-white-granite-slab.webp',
     gallery: [
+      '/images/s-white-granite-slab.webp',
       '/images/s-white.jpg',
-      'https://cpimg.tistatic.com/10662595/b/4/S-White-Polished-Granite-Slab..jpg',
     ],
     description: 'S White Polished Granite Slab is a premium quality white granite with a smooth, reflective polished finish. Ideal for flooring, countertops and wall cladding in both residential and commercial spaces.',
     specifications: {
@@ -32,10 +32,10 @@ export const products = [
     name: 'Black Galaxy Granite Slab',
     slug: 'black-galaxy-granite-slab',
     category: 'granite',
-    image: '/images/black-galaxy.jpg',
+    image: '/images/black-galaxy-granite-slab.webp',
     gallery: [
+      '/images/black-galaxy-granite-slab.webp',
       '/images/black-galaxy.jpg',
-      'https://cpimg.tistatic.com/10662594/b/4/Black-Galaxy-Granite-Slab..jpg',
     ],
     description: 'Black Galaxy Granite is a stunning black granite from Andhra Pradesh, India, featuring golden flecks that resemble a star-filled galaxy. Perfect for countertops, flooring and decorative applications.',
     specifications: {
@@ -56,10 +56,10 @@ export const products = [
     name: 'Sira Grey Granite Slab',
     slug: 'sira-grey-granite-slab',
     category: 'granite',
-    image: '/images/sira-grey.jpg',
+    image: '/images/sira-grey-granite-slab.webp',
     gallery: [
+      '/images/sira-grey-granite-slab.webp',
       '/images/sira-grey.jpg',
-      'https://cpimg.tistatic.com/10662593/b/4/Sira-Grey-Granite-Slab..jpg',
     ],
     description: 'Sira Grey Granite Slab features an elegant grey tone with subtle veining patterns. Sourced from Sira region in Karnataka, it offers excellent durability and a premium look for all stone applications.',
     specifications: {
@@ -80,10 +80,10 @@ export const products = [
     name: 'Ruby Red Granite Slab',
     slug: 'ruby-red-granite-slab',
     category: 'granite',
-    image: '/images/ruby-red.jpg',
+    image: '/images/ruby-red-granite-slab.webp',
     gallery: [
+      '/images/ruby-red-granite-slab.webp',
       '/images/ruby-red.jpg',
-      'https://cpimg.tistatic.com/10662590/b/4/Ruby-Red-Granite-Slab..jpg',
     ],
     description: 'Ruby Red Granite is a vibrant, deep red granite with a smooth polished surface. Ideal for high-end flooring, feature walls and countertops in luxury residential and commercial projects.',
     specifications: {
@@ -104,10 +104,10 @@ export const products = [
     name: 'Green Hassan Granite Slab',
     slug: 'green-hassan-granite-slab',
     category: 'granite',
-    image: '/images/green-hassan.jpg',
+    image: '/images/green-hassan-granite-slab.webp',
     gallery: [
+      '/images/green-hassan-granite-slab.webp',
       '/images/green-hassan.jpg',
-      'https://cpimg.tistatic.com/10662596/b/4/Green-Hassan-Granite-Slab..jpg',
     ],
     description: 'Green Hassan Granite is a distinctive dark green granite from Hassan district in Karnataka. Known for its unique color and durability, it is widely used in flooring, cladding and decorative applications.',
     specifications: {
@@ -296,10 +296,10 @@ export const products = [
     name: 'P White Granite',
     slug: 'p-white-granite',
     category: 'granite',
-    image: '/images/p-white.webp',
+    image: '/images/p-white-granite.webp',
     gallery: [
+      '/images/p-white-granite.webp',
       '/images/p-white.webp',
-      'https://cpimg.tistatic.com/13155977/b/4/P-White-Granite..webp',
     ],
     description: 'P White Granite (also known as Premier White) is a premium white granite with subtle grey and black specks. Its clean and bright appearance is perfect for luxury residential and commercial applications.',
     specifications: {
@@ -488,10 +488,10 @@ export const products = [
     name: 'Black Granite Leather Finish',
     slug: 'black-granite-leather-finish',
     category: 'granite',
-    image: '/images/black-galaxy.jpg',
+    image: '/images/black-granite-leather-finish.webp',
     gallery: [
+      '/images/black-granite-leather-finish.webp',
       '/images/black-galaxy.jpg',
-      'https://cpimg.tistatic.com/10662594/b/4/Black-Galaxy-Granite-Slab..jpg',
     ],
     description: 'Black Granite with Leather Finish offers a sophisticated matte look with a tactile, slightly textured surface. The leather finish is ideal for outdoor applications as it provides better grip and hides fingerprints.',
     specifications: {
@@ -584,10 +584,10 @@ export const products = [
     name: 'Jibily Green Granite',
     slug: 'jibily-green-granite',
     category: 'granite',
-    image: '/images/green-hassan.jpg',
+    image: '/images/jibily-green-granite.jpg',
     gallery: [
+      '/images/jibily-green-granite.jpg',
       '/images/green-hassan.jpg',
-      'https://cpimg.tistatic.com/10662596/b/4/Green-Hassan-Granite-Slab..jpg',
     ],
     description: 'Jibily Green Granite features a rich green tone with natural veining that creates a stunning, unique look. This granite is perfect for statement flooring, feature walls and outdoor applications.',
     specifications: {
@@ -634,10 +634,10 @@ export const products = [
     name: 'Indian White Marble',
     slug: 'indian-white-marble',
     category: 'marble',
-    image: '/images/p-white.webp',
+    image: '/images/indian-white-marble.webp',
     gallery: [
+      '/images/indian-white-marble.webp',
       '/images/p-white.webp',
-      'https://cpimg.tistatic.com/13155977/b/4/P-White-Granite..webp',
     ],
     description: 'Indian White Marble is a premium quality domestic marble with clean white tones and subtle natural veining. Cost-effective yet elegant, it is widely used for flooring and wall cladding in Indian residences.',
     specifications: {
@@ -658,10 +658,10 @@ export const products = [
     name: 'Green Marble',
     slug: 'green-marble',
     category: 'marble',
-    image: '/images/green-hassan.jpg',
+    image: '/images/green-marble.webp',
     gallery: [
+      '/images/green-marble.webp',
       '/images/green-hassan.jpg',
-      'https://cpimg.tistatic.com/10662596/b/4/Green-Hassan-Granite-Slab..jpg',
     ],
     description: 'Green Marble features rich, vibrant green tones with natural white veining. Its unique appearance makes it a popular choice for feature walls, bathroom accents and statement flooring.',
     specifications: {
@@ -732,10 +732,10 @@ export const products = [
     name: 'Statuario Soft Full Body Slab',
     slug: 'statuario-soft-full-body-slab',
     category: 'tiles',
-    image: '/images/s-white.jpg',
+    image: '/images/statuario-soft-full-body-slab.webp',
     gallery: [
+      '/images/statuario-soft-full-body-slab.webp',
       '/images/s-white.jpg',
-      'https://cpimg.tistatic.com/10662595/b/4/S-White-Polished-Granite-Slab..jpg',
     ],
     description: 'Statuario Soft Full Body Slab is an engineered stone slab that replicates the luxurious appearance of Statuario marble. The full-body construction ensures consistent pattern throughout the thickness.',
     specifications: {
@@ -828,10 +828,10 @@ export const products = [
     name: 'Statuario Soft Balcony Tiles',
     slug: 'statuario-soft-balcony-tiles',
     category: 'tiles',
-    image: '/images/sira-grey.jpg',
+    image: '/images/statuario-soft-balcony-tiles.webp',
     gallery: [
+      '/images/statuario-soft-balcony-tiles.webp',
       '/images/sira-grey.jpg',
-      'https://cpimg.tistatic.com/10662593/b/4/Sira-Grey-Granite-Slab..jpg',
     ],
     description: 'Statuario Soft Balcony Tiles are specially designed for outdoor and balcony use. The anti-slip texture ensures safety while maintaining the elegant Statuario marble appearance for outdoor spaces.',
     specifications: {
@@ -852,10 +852,10 @@ export const products = [
     name: 'Vitrified Tiles',
     slug: 'vitrified-tiles',
     category: 'tiles',
-    image: '/images/p-white.webp',
+    image: '/images/vitrified-tiles.jpg',
     gallery: [
+      '/images/vitrified-tiles.jpg',
       '/images/p-white.webp',
-      'https://cpimg.tistatic.com/13155977/b/4/P-White-Granite..webp',
     ],
     description: 'Premium Vitrified Tiles offering exceptional durability, low water absorption and high shine. Available in a wide range of colors, sizes and patterns for residential and commercial flooring applications.',
     specifications: {
@@ -878,7 +878,7 @@ export const categories = [
     id: 'granite',
     name: 'Granite',
     slug: 'granite',
-    image: '/images/black-galaxy.jpg',
+    image: '/images/granite-category.webp',
     description: 'Natural granite slabs and tiles in polished, leather and lapotra finishes',
     count: products.filter(p => p.category === 'granite').length,
   },
@@ -886,7 +886,7 @@ export const categories = [
     id: 'marble',
     name: 'Marble',
     slug: 'marble',
-    image: '/images/s-white.jpg',
+    image: '/images/marble-category.webp',
     description: 'Indian and imported natural marble in various colors and finishes',
     count: products.filter(p => p.category === 'marble').length,
   },
