@@ -109,7 +109,7 @@ export default function CompanyProfile() {
                 </div>
                 <button
                   onClick={() => openInquiry('Company Profile Inquiry')}
-                  className="bg-amber-700 hover:bg-amber-800 text-white font-semibold px-6 py-3 text-xs uppercase tracking-wider shrink-0 transition"
+                  className="btn-modern btn-modern-primary font-semibold px-7 py-3 text-xs uppercase tracking-wider shrink-0"
                 >
                   Send Inquiry Now
                 </button>

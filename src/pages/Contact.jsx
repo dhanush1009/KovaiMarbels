@@ -158,7 +158,7 @@ export default function Contact() {
                 <div className="pt-3 border-t border-stone-100 flex gap-3">
                   <a
                     href="tel:+919363102142"
-                    className="flex-1 bg-amber-700 hover:bg-amber-800 text-white font-semibold py-2.5 text-center text-xs uppercase tracking-wider transition rounded"
+                    className="btn-modern btn-modern-primary flex-1 font-semibold py-2.5 text-center text-xs uppercase tracking-wider"
                   >
                     Call Now
                   </a>
@@ -166,7 +166,7 @@ export default function Contact() {
                     href={`https://wa.me/919363102142?text=${whatsappMessage}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 text-center text-xs uppercase tracking-wider transition rounded flex items-center justify-center gap-1.5"
+                    className="btn-modern btn-modern-whatsapp flex-1 font-semibold py-2.5 text-center text-xs uppercase tracking-wider flex items-center justify-center gap-1.5"
                   >
                     <MessageSquare size={14} /> WhatsApp
                   </a>
@@ -196,7 +196,7 @@ export default function Contact() {
                         setSubmitted(false)
                         setFormData({ name: '', phone: '', email: '', product: '', message: '' })
                       }}
-                      className="bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold px-6 py-2.5 uppercase tracking-wider rounded"
+                      className="btn-modern btn-modern-dark text-xs font-semibold px-7 py-3 uppercase tracking-wider"
                     >
                       Send Another Inquiry
                     </button>
@@ -285,7 +285,7 @@ export default function Contact() {
                     <div className="pt-2">
                       <button
                         type="submit"
-                        className="w-full bg-amber-700 hover:bg-amber-800 text-white font-bold py-3 uppercase tracking-wider text-xs transition flex items-center justify-center gap-2 rounded shadow"
+                        className="btn-modern btn-modern-primary w-full font-bold py-3.5 uppercase tracking-wider text-xs flex items-center justify-center gap-2"
                       >
                         <Send size={15} /> Submit Inquiry
                       </button>

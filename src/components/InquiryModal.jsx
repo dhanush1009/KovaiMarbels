@@ -97,13 +97,13 @@ export default function InquiryModal() {
                 href={`https://wa.me/917313726756?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-5 py-2.5 rounded text-sm transition"
+                className="btn-modern btn-modern-whatsapp inline-flex items-center justify-center gap-2 font-semibold px-6 py-2.5 text-sm"
               >
                 <MessageSquare size={16} /> Continue on WhatsApp
               </a>
               <button
                 onClick={handleClose}
-                className="bg-stone-800 hover:bg-stone-900 text-white font-medium px-5 py-2.5 rounded text-sm transition"
+                className="btn-modern btn-modern-dark font-semibold px-6 py-2.5 text-sm"
               >
                 Close
               </button>
@@ -191,7 +191,7 @@ export default function InquiryModal() {
             <div className="pt-2 flex flex-col sm:flex-row gap-3">
               <button
                 type="submit"
-                className="flex-1 bg-amber-700 hover:bg-amber-800 text-white font-semibold py-2.5 px-4 rounded text-sm transition flex items-center justify-center gap-2 shadow-md hover:shadow"
+                className="btn-modern btn-modern-primary flex-1 font-semibold py-2.5 px-5 text-sm flex items-center justify-center gap-2"
               >
                 <Send size={15} /> Submit Inquiry
               </button>
@@ -199,7 +199,7 @@ export default function InquiryModal() {
                 href={`https://wa.me/917313726756?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2.5 px-4 rounded text-sm transition flex items-center justify-center gap-2"
+                className="btn-modern btn-modern-whatsapp font-semibold py-2.5 px-5 text-sm flex items-center justify-center gap-2"
               >
                 <MessageSquare size={15} /> WhatsApp
               </a>

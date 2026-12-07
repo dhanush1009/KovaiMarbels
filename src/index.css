@@ -24,7 +24,11 @@
   }
 }
 
-/* Animations */
+/* =========================================================
+   AwaikenThemes Artistic-Inspired Animation System
+   ========================================================= */
+
+/* Modal fade-in */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -38,6 +42,439 @@
 
 .animate-fadeIn {
   animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hero Slider staggered entrances */
+@keyframes heroSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroWordReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(100%) skewY(2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) skewY(0deg);
+  }
+}
+
+@keyframes heroImageKenBurns {
+  0% {
+    opacity: 0;
+    transform: scale(1.08);
+    clip-path: inset(0 12% 0 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.hero-badge-anim {
+  animation: heroSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+}
+
+.hero-word-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.hero-word-anim {
+  display: inline-block;
+  animation: heroWordReveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-desc-anim {
+  animation: heroSlideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both;
+}
+
+.hero-cta-anim {
+  animation: heroSlideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
+}
+
+.hero-trust-anim {
+  animation: heroSlideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.58s both;
+}
+
+.hero-img-anim {
+  animation: heroImageKenBurns 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+/* Slide progress bar */
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.slide-progress-bar {
+  transform-origin: left center;
+  animation: slideProgress 5.5s linear forwards;
+}
+
+/* Scrolling Ticker / Marquee */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Scroll-triggered Reveal animations */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-left.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(32px);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Split-text scroll animation */
+.text-anime-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.is-visible .text-anime-word {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* AwaikenThemes signature image-anime: reveal animation + diagonal shine sweep */
+@keyframes imageMaskReveal {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.image-anime {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-anime-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s cubic-bezier(0.25, 1, 0.5, 1),
+    transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.image-anime-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  animation: imageMaskReveal 0.85s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.image-anime-reveal img {
+  transform: scale(1.08);
+  transition: transform 0.95s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.image-anime-reveal.is-visible img {
+  transform: scale(1);
+}
+
+.image-anime::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 0%;
+  left: 50%;
+  top: 50%;
+  background-color: rgba(255, 255, 255, 0.32);
+  transform: translate(-50%, -50%) rotate(-45deg);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.image-anime:hover::after {
+  height: 250%;
+  transition: all 0.65s linear;
+  background-color: transparent;
+}
+
+/* Animated arrow button nudge */
+.btn-anime svg {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-anime:hover svg {
+  transform: translateX(4px);
+}
+
+/* =========================================================
+   Modern Trending Pill Button System
+   ========================================================= */
+.btn-modern {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9999px;
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.btn-modern::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-modern:hover {
+  transform: translateY(-2px);
+}
+
+.btn-modern:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-modern:hover::before {
+  left: 140%;
+}
+
+.btn-modern svg {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-modern:hover svg {
+  transform: translateX(2px);
+}
+
+.btn-modern-primary {
+  background: linear-gradient(135deg, #b45309, #d97706);
+  color: #ffffff;
+  box-shadow: 0 6px 20px -4px rgba(180, 83, 9, 0.45);
+}
+
+.btn-modern-primary:hover {
+  background: linear-gradient(135deg, #92400e, #b45309);
+  box-shadow: 0 10px 26px -4px rgba(180, 83, 9, 0.6);
+}
+
+.btn-modern-dark {
+  background-color: #1c1917;
+  color: #ffffff;
+  box-shadow: 0 6px 18px -4px rgba(28, 25, 23, 0.35);
+}
+
+.btn-modern-dark:hover {
+  background-color: #b45309;
+  box-shadow: 0 10px 24px -4px rgba(180, 83, 9, 0.45);
+}
+
+.btn-modern-outline {
+  border: 2px solid #292524;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #1c1917;
+}
+
+.btn-modern-outline:hover {
+  background-color: #1c1917;
+  border-color: #1c1917;
+  color: #ffffff;
+  box-shadow: 0 8px 20px -6px rgba(28, 25, 23, 0.3);
+}
+
+.btn-modern-outline-amber {
+  border: 2px solid #b45309;
+  background-color: #ffffff;
+  color: #92400e;
+}
+
+.btn-modern-outline-amber:hover {
+  background-color: #b45309;
+  color: #ffffff;
+  box-shadow: 0 8px 20px -4px rgba(180, 83, 9, 0.35);
+}
+
+.btn-modern-white {
+  background-color: #ffffff;
+  color: #1c1917;
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-modern-white:hover {
+  background-color: #fffbeb;
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.4);
+}
+
+.btn-modern-whatsapp {
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: #ffffff;
+  box-shadow: 0 6px 18px -4px rgba(5, 150, 105, 0.45);
+}
+
+.btn-modern-whatsapp:hover {
+  background: linear-gradient(135deg, #047857, #059669);
+  box-shadow: 0 10px 24px -4px rgba(5, 150, 105, 0.55);
+}
+
+/* =========================================================
+   Animated Trending Card Styles (Light & Dark variants)
+   ========================================================= */
+.anime-card {
+  position: relative;
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.anime-card::before {
+  content: "";
+  position: absolute;
+  left: 1.5rem;
+  right: 1.5rem;
+  bottom: 0;
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #b45309, #eab308, #b45309);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 20;
+  pointer-events: none;
+}
+
+.anime-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px -12px rgba(28, 25, 23, 0.16);
+  border-color: rgba(180, 83, 9, 0.4);
+}
+
+.anime-card:hover::before {
+  transform: scaleX(1);
+}
+
+.anime-card-dark {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anime-card-dark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(217, 119, 6, 0.16), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.anime-card-dark:hover {
+  transform: translateY(-8px);
+  border-color: rgba(217, 119, 6, 0.55);
+  box-shadow: 0 24px 40px -12px rgba(0, 0, 0, 0.5);
+}
+
+.anime-card-dark:hover::after {
+  opacity: 1;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero-badge-anim,
+  .hero-word-anim,
+  .hero-desc-anim,
+  .hero-cta-anim,
+  .hero-trust-anim,
+  .hero-img-anim,
+  .marquee-track,
+  .slide-progress-bar {
+    animation: none !important;
+  }
+
+  .reveal-item,
+  .reveal-left,
+  .reveal-right,
+  .text-anime-word,
+  .image-anime-reveal,
+  .image-anime-reveal img {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
 }
 
 /* Custom scrollbar */

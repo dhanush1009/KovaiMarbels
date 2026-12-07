@@ -123,14 +123,14 @@ export default function Header() {
           <div className="flex items-center gap-3">
             <a
               href="tel:+917313726756"
-              className="hidden md:flex items-center gap-2 bg-amber-700 hover:bg-amber-800 text-white px-5 py-2.5 font-semibold text-sm transition-colors"
+              className="btn-modern btn-modern-primary hidden md:flex items-center gap-2 px-5 py-2.5 font-semibold text-sm"
             >
               <Phone size={15} />
               Call Now
             </a>
             <Link
               to="/contact"
-              className="hidden md:block border-2 border-amber-700 text-amber-700 hover:bg-amber-700 hover:text-white px-5 py-2 font-semibold text-sm transition-colors"
+              className="btn-modern btn-modern-outline-amber hidden md:block px-5 py-2 font-semibold text-sm"
             >
               Get Quote
             </Link>
@@ -175,10 +175,10 @@ export default function Header() {
             )
           )}
           <div className="px-5 py-4 flex gap-3">
-            <a href="tel:+917313726756" className="flex-1 flex items-center justify-center gap-2 bg-amber-700 text-white py-3 font-semibold">
+            <a href="tel:+917313726756" className="btn-modern btn-modern-primary flex-1 flex items-center justify-center gap-2 py-3 font-semibold text-sm">
               <Phone size={16} /> Call Now
             </a>
-            <Link to="/contact" className="flex-1 flex items-center justify-center border-2 border-amber-700 text-amber-700 py-3 font-semibold">
+            <Link to="/contact" className="btn-modern btn-modern-outline-amber flex-1 flex items-center justify-center py-3 font-semibold text-sm">
               Get Quote
             </Link>
           </div>

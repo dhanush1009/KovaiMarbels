@@ -83,9 +83,9 @@ export default function Products({ defaultCategory = 'all' }) {
               <div className="flex flex-wrap gap-2 w-full md:w-auto">
                 <button
                   onClick={() => handleCategoryChange('all')}
-                  className={`px-4 py-2 text-xs font-bold uppercase tracking-wider rounded-sm transition ${
+                  className={`btn-modern px-5 py-2 text-xs font-bold uppercase tracking-wider ${
                     activeCategory === 'all'
-                      ? 'bg-amber-700 text-white'
+                      ? 'btn-modern-primary'
                       : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
                   }`}
                 >
@@ -95,9 +95,9 @@ export default function Products({ defaultCategory = 'all' }) {
                   <button
                     key={cat.id}
                     onClick={() => handleCategoryChange(cat.id)}
-                    className={`px-4 py-2 text-xs font-bold uppercase tracking-wider rounded-sm transition ${
+                    className={`btn-modern px-5 py-2 text-xs font-bold uppercase tracking-wider ${
                       activeCategory === cat.id
-                        ? 'bg-amber-700 text-white'
+                        ? 'btn-modern-primary'
                         : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
                     }`}
                   >
@@ -171,7 +171,7 @@ export default function Products({ defaultCategory = 'all' }) {
                   setSearchQuery('')
                   handleCategoryChange('all')
                 }}
-                className="bg-amber-700 hover:bg-amber-800 text-white text-xs font-semibold px-5 py-2.5 uppercase tracking-wider rounded"
+                className="btn-modern btn-modern-primary text-xs font-semibold px-6 py-2.5 uppercase tracking-wider"
               >
                 Reset Filters
               </button>
@@ -189,7 +189,7 @@ export default function Products({ defaultCategory = 'all' }) {
                 <div className="text-center mt-12">
                   <button
                     onClick={() => setVisibleCount(prev => prev + 12)}
-                    className="bg-stone-900 hover:bg-amber-700 text-white font-semibold px-8 py-3 text-xs uppercase tracking-wider transition shadow"
+                    className="btn-modern btn-modern-dark font-semibold px-8 py-3.5 text-xs uppercase tracking-wider"
                   >
                     Load More Products ({filteredProducts.length - visibleCount} remaining)
                   </button>

@@ -29,7 +29,7 @@ export default function ProductDetail() {
         <p className="text-stone-600 text-sm mb-6">The requested marble or granite product could not be located.</p>
         <Link
           to="/products"
-          className="bg-amber-700 text-white px-6 py-2.5 text-xs font-semibold uppercase tracking-wider inline-block"
+          className="btn-modern btn-modern-primary px-7 py-3 text-xs font-semibold uppercase tracking-wider inline-block"
         >
           Return to Product Catalog
         </Link>
@@ -121,13 +121,13 @@ export default function ProductDetail() {
                 href={`https://wa.me/917313726756?text=${whatsappMessage}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2.5 px-4 rounded text-xs transition"
+                className="btn-modern btn-modern-whatsapp flex-1 inline-flex items-center justify-center gap-2 font-semibold py-2.5 px-4 text-xs"
               >
                 <MessageSquare size={16} /> WhatsApp Inquiry
               </a>
               <a
                 href="tel:+917313726756"
-                className="flex-1 inline-flex items-center justify-center gap-2 bg-stone-800 hover:bg-stone-900 text-white font-medium py-2.5 px-4 rounded text-xs transition"
+                className="btn-modern btn-modern-dark flex-1 inline-flex items-center justify-center gap-2 font-semibold py-2.5 px-4 text-xs"
               >
                 <Phone size={15} /> Call: +91 73137 26756
               </a>
@@ -211,7 +211,7 @@ export default function ProductDetail() {
             <div className="pt-2 mt-auto">
               <button
                 onClick={() => openInquiry(product.name)}
-                className="w-full bg-amber-700 hover:bg-amber-800 text-white font-bold py-3 px-6 uppercase tracking-wider text-xs transition flex items-center justify-center gap-2 shadow"
+                className="btn-modern btn-modern-primary w-full font-bold py-3.5 px-6 uppercase tracking-wider text-xs flex items-center justify-center gap-2"
               >
                 <Send size={15} /> Send Inquiry for {product.name}
               </button>
@@ -288,7 +288,7 @@ export default function ProductDetail() {
 
                 <button
                   type="submit"
-                  className="w-full bg-stone-900 hover:bg-amber-700 text-white font-bold py-3 uppercase tracking-wider transition"
+                  className="btn-modern btn-modern-dark w-full font-bold py-3.5 uppercase tracking-wider text-xs"
                 >
                   Submit Inquiry
                 </button>
