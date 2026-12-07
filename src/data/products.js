@@ -1,4 +1,4 @@
-// Product data for Kovai Marbles & Granites
+﻿// Product data for Kovai Marbles & Granites
 // Original images stored in /images/ with CDN fallback
 
 export const products = [
@@ -131,7 +131,6 @@ export const products = [
     image: '/images/zubrana.webp',
     gallery: [
       '/images/zubrana.webp',
-      'https://cpimg.tistatic.com/12816292/b/4/Zubrana-Polished-Granite..webp',
     ],
     description: 'Zubrana Polished Granite is an exotic granite variety with striking pattern and excellent polish quality. Perfect for premium residential and commercial flooring and countertop applications.',
     specifications: {
@@ -155,7 +154,6 @@ export const products = [
     image: '/images/rajshree-red.webp',
     gallery: [
       '/images/rajshree-red.webp',
-      'https://cpimg.tistatic.com/13155965/b/4/Rajshree-Red-Granite..webp',
     ],
     description: 'Rajshree Red Granite features a rich red tone with distinctive patterns. This granite is widely used for flooring, staircases and exterior cladding in both residential and commercial buildings.',
     specifications: {
@@ -179,7 +177,6 @@ export const products = [
     image: '/images/black-pearl.webp',
     gallery: [
       '/images/black-pearl.webp',
-      'https://cpimg.tistatic.com/13155967/b/4/Black-Pearl-Granite..webp',
     ],
     description: 'Black Pearl Granite from Andhra Pradesh features a deep black base with shimmering silver and grey crystals. The polished surface creates a luxurious appearance ideal for premium projects.',
     specifications: {
@@ -203,7 +200,6 @@ export const products = [
     image: '/images/coffee-brown.webp',
     gallery: [
       '/images/coffee-brown.webp',
-      'https://cpimg.tistatic.com/13155968/b/4/Coffee-Brown-Granite..webp',
     ],
     description: 'Coffee Brown Granite features warm brown tones with subtle darker veins and specks. This versatile granite is popular for kitchen countertops, flooring and wall applications.',
     specifications: {
@@ -227,7 +223,6 @@ export const products = [
     image: '/images/coin-black-lapotra.webp',
     gallery: [
       '/images/coin-black-lapotra.webp',
-      'https://cpimg.tistatic.com/13155970/b/4/Coin-Black-Lapotra-Granite-Slab..webp',
     ],
     description: 'Coin Black Lapotra Granite features a unique leathered finish that adds texture and character to the deep black granite. The Lapotra finish offers anti-slip properties ideal for outdoor use.',
     specifications: {
@@ -251,7 +246,6 @@ export const products = [
     image: '/images/cotton-white.webp',
     gallery: [
       '/images/cotton-white.webp',
-      'https://cpimg.tistatic.com/13155972/b/4/Cotton-White-Granite..webp',
     ],
     description: 'Cotton White Granite is a beautiful white granite with subtle grey veining. Its clean, fresh appearance makes it one of the most popular choices for kitchen countertops and bathroom applications.',
     specifications: {
@@ -275,7 +269,6 @@ export const products = [
     image: '/images/jakaranda-pink.webp',
     gallery: [
       '/images/jakaranda-pink.webp',
-      'https://cpimg.tistatic.com/13155974/b/4/JAKARANDA-PINK-GRANITE..webp',
     ],
     description: 'Jakaranda Pink Granite is a beautiful pink granite with distinctive swirling patterns and sparkling crystals. Its warm pink tones add elegance to any residential or commercial space.',
     specifications: {
@@ -323,7 +316,6 @@ export const products = [
     image: '/images/retro-white.webp',
     gallery: [
       '/images/retro-white.webp',
-      'https://cpimg.tistatic.com/13155978/b/4/RETRO-WHITE-GRANITE..webp',
     ],
     description: 'Retro White Granite features a unique white base with distinctive brown and grey veining that creates a classic, timeless look. Ideal for flooring, countertops and wall cladding.',
     specifications: {
@@ -347,7 +339,6 @@ export const products = [
     image: '/images/tan-brown.webp',
     gallery: [
       '/images/tan-brown.webp',
-      'https://cpimg.tistatic.com/13155983/b/4/Tan-Brown-Granite..webp',
     ],
     description: 'Tan Brown Granite from Andhra Pradesh features a rich mixture of brown, black, and pink feldspar crystals. Its warm, earthy tones are complemented by its mirror-polished finish.',
     specifications: {
@@ -371,7 +362,6 @@ export const products = [
     image: '/images/tumkur-red.webp',
     gallery: [
       '/images/tumkur-red.webp',
-      'https://cpimg.tistatic.com/13155994/b/4/Tumkur-Red-Granite..webp',
     ],
     description: 'Tumkur Red Granite is a vibrant red granite from Tumkur district in Karnataka. It features a rich red base with darker red and black mineral inclusions, ideal for statement flooring and exterior applications.',
     specifications: {
@@ -395,7 +385,6 @@ export const products = [
     image: '/images/coffee-brown.webp',
     gallery: [
       '/images/coffee-brown.webp',
-      'https://cpimg.tistatic.com/13155968/b/4/Coffee-Brown-Granite..webp',
     ],
     description: 'Copper Silk Granite features a beautiful blend of pink, brown and copper tones with a silky leather finish. Its unique appearance makes it highly sought after for premium kitchen and commercial applications.',
     specifications: {
@@ -419,7 +408,6 @@ export const products = [
     image: '/images/black-pearl.webp',
     gallery: [
       '/images/black-pearl.webp',
-      'https://cpimg.tistatic.com/13155967/b/4/Black-Pearl-Granite..webp',
     ],
     description: 'Z Black Granite (Absolute Black) is a pure, solid black granite with single-side polished finish. Its uniform black color makes it the ideal choice for contemporary and minimalist designs.',
     specifications: {
@@ -443,7 +431,6 @@ export const products = [
     image: '/images/coffee-brown.webp',
     gallery: [
       '/images/coffee-brown.webp',
-      'https://cpimg.tistatic.com/13155968/b/4/Coffee-Brown-Granite..webp',
     ],
     description: 'Z Brown Granite is a versatile brown granite with natural variations and patterns. Its warm brown tones complement both traditional and modern design aesthetics.',
     specifications: {
@@ -467,7 +454,6 @@ export const products = [
     image: '/images/tan-brown.webp',
     gallery: [
       '/images/tan-brown.webp',
-      'https://cpimg.tistatic.com/13155983/b/4/Tan-Brown-Granite..webp',
     ],
     description: 'Sparkle Brown Granite is a rich brown granite with shimmering crystal inclusions that sparkle in the light. The polished finish enhances its natural beauty, making it perfect for premium interiors.',
     specifications: {
@@ -515,7 +501,6 @@ export const products = [
     image: '/images/coin-black-lapotra.webp',
     gallery: [
       '/images/coin-black-lapotra.webp',
-      'https://cpimg.tistatic.com/13155970/b/4/Coin-Black-Lapotra-Granite-Slab..webp',
     ],
     description: 'Coin Black Granite Slab is a premium black granite variety with a uniform deep black color. Excellent for flooring, countertops and feature walls in modern and contemporary interiors.',
     specifications: {
@@ -539,7 +524,6 @@ export const products = [
     image: '/images/sira-grey.jpg',
     gallery: [
       '/images/sira-grey.jpg',
-      'https://cpimg.tistatic.com/10662593/b/4/Sira-Grey-Granite-Slab..jpg',
     ],
     description: 'Ice Blue Lapotra Granite features cool blue-grey tones with a distinctive leathered finish. Its unique coloring and texture make it perfect for feature walls, outdoor spaces and contemporary designs.',
     specifications: {
@@ -563,7 +547,6 @@ export const products = [
     image: '/images/tan-brown.webp',
     gallery: [
       '/images/tan-brown.webp',
-      'https://cpimg.tistatic.com/13155983/b/4/Tan-Brown-Granite..webp',
     ],
     description: 'Leather Brown Granite combines warm brown hues with a distinctive leather finish for a sophisticated, contemporary look. Excellent for kitchen countertops, outdoor applications and commercial spaces.',
     specifications: {
@@ -613,7 +596,6 @@ export const products = [
     image: '/images/retro-white.webp',
     gallery: [
       '/images/retro-white.webp',
-      'https://cpimg.tistatic.com/13155978/b/4/RETRO-WHITE-GRANITE..webp',
     ],
     description: 'Italian Statuario Marble is one of the finest and most luxurious marbles in the world. Known for its pure white background with dramatic grey veining, it exudes timeless elegance for high-end applications.',
     specifications: {
@@ -685,7 +667,6 @@ export const products = [
     image: '/images/zubrana.webp',
     gallery: [
       '/images/zubrana.webp',
-      'https://cpimg.tistatic.com/12816292/b/4/Zubrana-Polished-Granite..webp',
     ],
     description: 'We supply a wide range of premium imported marbles from Italy, Spain, Turkey and other countries. Each variety offers unique colors, patterns and veining that add unparalleled luxury to any space.',
     specifications: {
@@ -709,7 +690,6 @@ export const products = [
     image: '/images/cotton-white.webp',
     gallery: [
       '/images/cotton-white.webp',
-      'https://cpimg.tistatic.com/13155972/b/4/Cotton-White-Granite..webp',
     ],
     description: 'Marble Tiles offer the timeless beauty of natural marble in convenient tile formats. Available in various sizes, colors and finishes for flooring, walls and decorative applications.',
     specifications: {
@@ -759,7 +739,6 @@ export const products = [
     image: '/images/cotton-white.webp',
     gallery: [
       '/images/cotton-white.webp',
-      'https://cpimg.tistatic.com/13155972/b/4/Cotton-White-Granite..webp',
     ],
     description: 'Alexa Calcutta Matt Full Body Tiles feature the elegant Calcutta marble pattern in a sophisticated matte finish. Perfect for contemporary spaces where subtlety and refinement are desired.',
     specifications: {
@@ -783,7 +762,6 @@ export const products = [
     image: '/images/tan-brown.webp',
     gallery: [
       '/images/tan-brown.webp',
-      'https://cpimg.tistatic.com/13155983/b/4/Tan-Brown-Granite..webp',
     ],
     description: 'Breccia Atlanta Full Body Tiles feature dramatic breccia marble patterns with rich beige, brown and cream tones. The full body construction provides durability while maintaining an authentic stone appearance.',
     specifications: {
@@ -807,7 +785,6 @@ export const products = [
     image: '/images/retro-white.webp',
     gallery: [
       '/images/retro-white.webp',
-      'https://cpimg.tistatic.com/13155978/b/4/RETRO-WHITE-GRANITE..webp',
     ],
     description: 'Calcutta Brera Gold Full Body Tiles combine the classic beauty of Calcutta marble with subtle golden veins for an opulent finish. Ideal for luxury residential and high-end commercial applications.',
     specifications: {

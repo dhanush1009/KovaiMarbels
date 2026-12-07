@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import { useParams, Link, useNavigate } from 'react-router-dom'
 import { ArrowLeft, Send, Phone, MessageSquare, ShieldCheck, Check, Layers, Share2 } from 'lucide-react'
 import { getProductBySlug, getRelatedProducts, products } from '../data/products'
@@ -21,6 +21,11 @@ export default function ProductDetail() {
   })
   const [inlineSubmitted, setInlineSubmitted] = useState(false)
   const [activeImageIndex, setActiveImageIndex] = useState(0)
+
+  useEffect(() => {
+    setActiveImageIndex(0)
+    setInlineSubmitted(false)
+  }, [slug])
 
   if (!product) {
     return (
@@ -88,7 +93,7 @@ export default function ProductDetail() {
                 className="w-full h-full object-cover"
                 onError={(e) => {
                   e.target.onerror = null
-                  e.target.src = 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80'
+                  e.target.src = product.image || '/images/s-white.jpg'
                 }}
               />
               {product.isNewArrival && (
@@ -109,7 +114,15 @@ export default function ProductDetail() {
                       activeImageIndex === idx ? 'border-amber-700' : 'border-stone-200 opacity-70 hover:opacity-100'
                     }`}
                   >
-                    <img src={img} alt={`${product.name} view ${idx + 1}`} className="w-full h-full object-cover" />
+                    <img
+                      src={img}
+                      alt={`${product.name} view ${idx + 1}`}
+                      className="w-full h-full object-cover"
+                      onError={(e) => {
+                        e.target.onerror = null
+                        e.target.src = product.image || '/images/s-white.jpg'
+                      }}
+                    />
                   </button>
                 ))}
               </div>
