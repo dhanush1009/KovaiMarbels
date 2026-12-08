@@ -57,7 +57,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero-desc-anim text-stone-200 text-base sm:text-lg max-w-2xl leading-relaxed font-medium">
-            Kovai Marbles &amp; Granites is an established trader, wholesaler, retailer and supplier providing exquisite natural stone slabs, high-grade granite, and durable full-body tiles for residential and commercial spaces.
+            Kovai Marbles Granites stands as a trusted name when it comes to elegant and enduring surface solutions. As a trader, wholesaler, retailer, and supplier, we bring together premium aesthetics and unmatched functionality.
           </p>
 
           {/* CTAs */}
@@ -77,10 +77,10 @@ export default function Hero() {
             </Link>
 
             <a
-              href="tel:+919344233925"
+              href="tel:07313726756"
               className="btn-modern inline-flex items-center gap-2 bg-stone-900/90 hover:bg-stone-800 text-white border border-stone-600 px-6 py-3 text-sm font-semibold shadow-sm"
             >
-              <Phone size={16} className="text-amber-400" /> +91 93442 33925
+              <Phone size={16} className="text-amber-400" /> 07313726756
             </a>
           </div>
 

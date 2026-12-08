@@ -43,13 +43,13 @@ export default function CompanyProfile() {
 
                 <div className="prose prose-stone max-w-none text-stone-700 space-y-4 text-sm sm:text-base leading-relaxed">
                   <p>
-                    Established in the year <strong>1999</strong> at Coimbatore (Tamil Nadu, India), <strong>Kovai Marbles Granites</strong> has cemented its standing as a renowned <strong>Trader, Wholesaler, Retailer and Supplier</strong> of an unmatched collection of Natural Granites, Marbles, and Designer Full Body Tiles.
+                    Established in <strong>1999</strong>, <strong>Kovai Marbles Granites</strong> has grown to become a distinguished name in the natural and engineered stone industry. Based in <strong>Coimbatore, Tamil Nadu, India</strong>, the company operates as a <strong>trader, wholesaler, retailer, and supplier</strong> of premium marble and granite products.
                   </p>
                   <p>
-                    Under the visionary guidance of our mentor and CEO, <strong>Mr. Abhishek Mehta</strong>, the organization has consistently met the exacting requirements of residential proprietors, architects, interior stylists, and large infrastructure contractors throughout South India and beyond.
+                    The product range includes <em>statuario soft full body slab, alexa calcutta matt full body tile, breccia atlanta full body tiles, calcutta brera gold full body tile, statuario soft balcony tiles, coin black granite tile, s white polished granite slab, and sira grey granite</em>. Each product is sourced with care to ensure quality, aesthetic appeal, and long-lasting performance.
                   </p>
                   <p>
-                    Our extensive portfolio incorporates coveted granite varieties such as <em>S White Polished Granite, Black Galaxy, Sira Grey, Ruby Red, Green Hassan, Zubrana Polished, Coffee Brown, Black Pearl, and Z Black</em>. We additionally offer premier Indian white marbles, imported Italian marbles, Kota stone, Tandur stone, and resilient full-body and vitrified tiles designed for intensive residential, retail, and industrial usage.
+                    Under the leadership of CEO <strong>Mr. Abhishek Mehta</strong>, though not a manufacturer, strong partnerships with top-tier producers ensure the supply chain remains robust and reliable. Whether building a luxury home, revamping a commercial space, or crafting a signature outdoor area, we provide trusted material solutions crafted for impact, endurance, and elegance.
                   </p>
                 </div>
               </div>
@@ -126,31 +126,35 @@ export default function CompanyProfile() {
                 <dl className="space-y-3.5 text-xs">
                   <div>
                     <dt className="text-stone-400 font-semibold uppercase tracking-wider">Company Name</dt>
-                    <dd className="text-stone-900 font-bold text-sm mt-0.5">Kovai Marbles Granites</dd>
+                    <dd className="text-stone-900 font-bold text-sm mt-0.5">KOVAI MARBLES GRANITES</dd>
+                  </div>
+                  <div className="border-t border-stone-200 pt-2.5">
+                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Nature of Business</dt>
+                    <dd className="text-stone-900 font-semibold mt-0.5">Trader, Wholesaler, Retailer, Supplier</dd>
+                  </div>
+                  <div className="border-t border-stone-200 pt-2.5">
+                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Location</dt>
+                    <dd className="text-stone-900 font-semibold mt-0.5">Coimbatore, Tamil Nadu, India</dd>
                   </div>
                   <div className="border-t border-stone-200 pt-2.5">
                     <dt className="text-stone-400 font-semibold uppercase tracking-wider">Year of Establishment</dt>
                     <dd className="text-stone-900 font-semibold mt-0.5">1999</dd>
                   </div>
                   <div className="border-t border-stone-200 pt-2.5">
-                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Nature of Business</dt>
-                    <dd className="text-stone-900 font-semibold mt-0.5">Trader, Wholesaler, Retailer & Supplier</dd>
+                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">No. of Employees</dt>
+                    <dd className="text-stone-900 font-semibold mt-0.5">10</dd>
                   </div>
                   <div className="border-t border-stone-200 pt-2.5">
-                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Chief Executive Officer</dt>
-                    <dd className="text-stone-900 font-semibold mt-0.5">Mr. Abhishek Mehta</dd>
-                  </div>
-                  <div className="border-t border-stone-200 pt-2.5">
-                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">GST Registration Number</dt>
+                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">GST Number</dt>
                     <dd className="text-amber-800 font-mono font-bold mt-0.5">33AEAPA8985N1Z5</dd>
                   </div>
                   <div className="border-t border-stone-200 pt-2.5">
-                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Registered Location</dt>
-                    <dd className="text-stone-900 font-semibold mt-0.5">Coimbatore, Tamil Nadu, India</dd>
+                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Banker</dt>
+                    <dd className="text-stone-900 font-semibold mt-0.5">Kotak Mahindra Bank</dd>
                   </div>
                   <div className="border-t border-stone-200 pt-2.5">
-                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Primary Operations</dt>
-                    <dd className="text-stone-900 font-semibold mt-0.5">Granite Slabs, Marble, Natural Stone & Tiles</dd>
+                    <dt className="text-stone-400 font-semibold uppercase tracking-wider">Annual Turnover</dt>
+                    <dd className="text-stone-900 font-semibold mt-0.5">INR 5 Crore</dd>
                   </div>
                 </dl>
               </div>
@@ -162,14 +166,11 @@ export default function CompanyProfile() {
                 </h4>
                 <p className="text-stone-700">
                   <strong>Mr. Abhishek Mehta</strong><br />
-                  <span className="text-stone-500">Chief Executive Officer</span>
+                  <span className="text-stone-500">CEO · Accepts only Domestic inquiries</span>
                 </p>
                 <div className="space-y-2 pt-2 border-t border-amber-900/10">
-                  <a href="tel:+917313726756" className="flex items-center gap-2 text-stone-800 hover:text-amber-700 font-semibold">
-                    <Phone size={14} className="text-amber-700" /> +91 73137 26756
-                  </a>
-                  <a href="tel:+919363102142" className="flex items-center gap-2 text-stone-800 hover:text-amber-700 font-semibold">
-                    <Phone size={14} className="text-amber-700" /> +91 93631 02142
+                  <a href="tel:07313726756" className="flex items-center gap-2 text-stone-800 hover:text-amber-700 font-semibold">
+                    <Phone size={14} className="text-amber-700" /> 07313726756
                   </a>
                 </div>
               </div>

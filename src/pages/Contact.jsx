@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, MessageSquare, Building2, FileText } from 'lucide-react'
+import { MapPin, Phone, Clock, Send, CheckCircle2, MessageSquare, Building2, User, FileText } from 'lucide-react'
 import { products } from '../data/products'
 
 export default function Contact() {
@@ -35,7 +35,7 @@ export default function Contact() {
   }
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Kovai Marbles & Stones, my name is ${formData.name || 'a customer'}. I would like to inquire about: ${formData.product || 'Marbles, Granites & Natural Stones'}.`
+    `Hello Kovai Marbles Granites, my name is ${formData.name || 'a customer'}. I would like to inquire about: ${formData.product || 'Marbles, Granites & Full Body Tiles'}.`
   )
 
   return (
@@ -44,13 +44,13 @@ export default function Contact() {
       <section className="bg-stone-900 text-white py-14 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 relative z-10">
           <span className="text-amber-400 text-xs font-semibold uppercase tracking-widest block mb-2">
-            Get in Touch
+            Contact Us
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-            Contact Kovai Marbles &amp; Stones
+            Contact KOVAI MARBLES GRANITES
           </h1>
           <p className="text-stone-300 text-sm mt-2 max-w-2xl leading-relaxed">
-            Imported Marbles &amp; Granites, Indian Marble &amp; Granites, Kadappa - Kota &amp; All Natural Stones, Ceramic Tiles, Sanitarywares.
+            Trader, Wholesaler, Retailer and Supplier of premium marble, granite slabs, and full body tiles in Coimbatore, Tamil Nadu, India.
           </p>
         </div>
       </section>
@@ -65,82 +65,43 @@ export default function Contact() {
               <div className="bg-white p-6 rounded-sm border border-stone-200 shadow-sm space-y-5">
                 <div className="pb-3 border-b border-stone-100">
                   <h2 className="text-lg font-bold text-stone-900 flex items-center gap-2">
-                    <Building2 size={18} className="text-amber-700" /> Kovai Marbles &amp; Stones (KMS)
+                    <Building2 size={18} className="text-amber-700" /> KOVAI MARBLES GRANITES
                   </h2>
-                  <p className="text-xs text-amber-800 font-semibold mt-0.5">
-                    கோவை மார்பிள்ஸ் &amp; ஸ்டோன்ஸ்
-                  </p>
-                  <p className="text-xs text-stone-600 mt-1.5 leading-relaxed">
-                    Imported Marbles &amp; Granites, Indian Marble &amp; Granites, Kadappa - Kota &amp; All Natural Stones, Ceramic Tiles, Sanitarywares.
+                  <p className="text-xs text-stone-500 mt-1">
+                    Trader, Wholesaler, Retailer &amp; Supplier · Established 1999
                   </p>
                 </div>
 
                 <div className="space-y-4 text-xs">
-                  {/* Neelambur Branch Address */}
+                  {/* Executive */}
                   <div className="flex items-start gap-3">
-                    <MapPin size={16} className="text-amber-700 shrink-0 mt-0.5" />
+                    <User size={16} className="text-amber-700 shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Neelambur Branch</span>
-                      <span className="text-stone-800 leading-relaxed block font-medium">
-                        552/1, Avinashi Road, Neelambur, Coimbatore - 641 062.
-                      </span>
-                      <a href="tel:+919344233925" className="inline-block text-amber-800 font-bold hover:underline mt-0.5">
-                        Cell: 93442 33925
-                      </a>
+                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Contact Person</span>
+                      <span className="font-bold text-stone-900 text-sm">Mr Abhishek Mehta</span>
+                      <span className="text-stone-500 block">CEO</span>
                     </div>
                   </div>
 
-                  {/* Head Office Address */}
+                  {/* Address */}
                   <div className="flex items-start gap-3">
                     <MapPin size={16} className="text-amber-700 shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Head Office (H.O)</span>
+                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Address</span>
                       <span className="text-stone-800 leading-relaxed block font-medium">
-                        H.O: 360/2, Thadagam Road, Coimbatore - 641 025.
+                        Sf.No.360/2, Near J.M Hospital, Thadagam Road, Edayarpalayam, Thadagam Main Road, Coimbatore - 641025, Tamil Nadu, India
                       </span>
-                      <a href="tel:+919363102142" className="inline-block text-amber-800 font-bold hover:underline mt-0.5">
-                        Cell: 93631 02142
-                      </a>
                     </div>
                   </div>
 
-                  {/* Phone */}
+                  {/* Mobile */}
                   <div className="flex items-start gap-3">
                     <Phone size={16} className="text-amber-700 shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Cell Numbers</span>
-                      <div className="space-y-1 mt-0.5">
-                        <a href="tel:+919344233925" className="block text-stone-900 font-bold hover:text-amber-700">
-                          +91 93442 33925 (Neelambur)
-                        </a>
-                        <a href="tel:+919363102142" className="block text-stone-900 font-bold hover:text-amber-700">
-                          +91 93631 02142 (H.O)
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Email */}
-                  <div className="flex items-start gap-3">
-                    <Mail size={16} className="text-amber-700 shrink-0 mt-0.5" />
-                    <div>
-                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">E-Mail</span>
-                      <a
-                        href="mailto:kovaimarbles.stones@gmail.com"
-                        className="text-stone-900 font-bold hover:text-amber-700 break-all"
-                      >
-                        kovaimarbles.stones@gmail.com
+                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Mobile</span>
+                      <a href="tel:07313726756" className="block text-stone-900 font-bold hover:text-amber-700 mt-0.5 text-sm">
+                        07313726756
                       </a>
-                    </div>
-                  </div>
-
-                  {/* Hours */}
-                  <div className="flex items-start gap-3">
-                    <Clock size={16} className="text-amber-700 shrink-0 mt-0.5" />
-                    <div>
-                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Business Working Hours</span>
-                      <span className="text-stone-800 font-medium">Monday to Saturday: 9:00 AM – 7:00 PM</span>
-                      <span className="text-stone-500 block">Sunday: By Prior Appointment</span>
                     </div>
                   </div>
 
@@ -148,8 +109,18 @@ export default function Contact() {
                   <div className="flex items-start gap-3">
                     <FileText size={16} className="text-amber-700 shrink-0 mt-0.5" />
                     <div>
-                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">GST No.</span>
-                      <span className="font-mono font-bold text-amber-900 text-xs block">33AATFK3123B1ZQ</span>
+                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">GST</span>
+                      <span className="font-mono font-bold text-amber-900 text-xs block">33AEAPA8985N1Z5</span>
+                    </div>
+                  </div>
+
+                  {/* Inquiry Scope */}
+                  <div className="flex items-start gap-3">
+                    <Clock size={16} className="text-amber-700 shrink-0 mt-0.5" />
+                    <div>
+                      <span className="text-stone-400 uppercase tracking-wider block font-semibold text-[10px]">Inquiry Coverage</span>
+                      <span className="text-stone-800 font-medium block">Accepts only Domestic inquiries</span>
+                      <span className="text-stone-500 block">Mon–Sat: 9:00 AM – 7:00 PM</span>
                     </div>
                   </div>
                 </div>
@@ -157,13 +128,13 @@ export default function Contact() {
                 {/* Fast Action Buttons */}
                 <div className="pt-3 border-t border-stone-100 flex gap-3">
                   <a
-                    href="tel:+919363102142"
+                    href="tel:07313726756"
                     className="btn-modern btn-modern-primary flex-1 font-semibold py-2.5 text-center text-xs uppercase tracking-wider"
                   >
                     Call Now
                   </a>
                   <a
-                    href={`https://wa.me/919363102142?text=${whatsappMessage}`}
+                    href={`https://wa.me/917313726756?text=${whatsappMessage}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-modern btn-modern-whatsapp flex-1 font-semibold py-2.5 text-center text-xs uppercase tracking-wider flex items-center justify-center gap-1.5"
@@ -178,18 +149,18 @@ export default function Contact() {
             <div className="lg:col-span-7">
               <div className="bg-white p-6 sm:p-8 rounded-sm border border-stone-200 shadow-sm">
                 <h2 className="text-xl font-bold text-stone-900 mb-1">
-                  Send Your Stone Requirement
+                  Tell Us Your Requirement
                 </h2>
                 <p className="text-stone-500 text-xs mb-6">
-                  Please fill out the form below. We will provide detailed slab pricing, availability, and delivery schedules.
+                  Please fill out the form below to get quotation, price list, and product availability. For an immediate response, call 07313726756.
                 </p>
 
                 {submitted ? (
                   <div className="bg-emerald-50 border border-emerald-200 p-8 rounded text-center">
                     <CheckCircle2 size={48} className="text-emerald-600 mx-auto mb-3" />
-                    <h3 className="text-xl font-bold text-emerald-950 mb-1">Inquiry Successfully Received!</h3>
+                    <h3 className="text-xl font-bold text-emerald-950 mb-1">Thank You! We Have Received Your Requirements</h3>
                     <p className="text-xs text-emerald-800 leading-relaxed max-w-md mx-auto mb-6">
-                      Thank you for contacting Kovai Marbles &amp; Stones. Our team will review your request and contact you within business hours.
+                      For an immediate response, please call <strong>07313726756</strong>. Mr Abhishek Mehta&apos;s team will reply shortly with the best price.
                     </p>
                     <button
                       onClick={() => {
@@ -220,13 +191,13 @@ export default function Contact() {
 
                       <div>
                         <label className="block font-semibold text-stone-700 mb-1">
-                          Phone Number <span className="text-red-500">*</span>
+                          Mobile Number <span className="text-red-500">*</span>
                         </label>
                         <input
                           type="tel"
                           value={formData.phone}
                           onChange={e => setFormData({ ...formData, phone: e.target.value })}
-                          placeholder="+91 93631 02142"
+                          placeholder="07313726756"
                           className={`w-full p-2.5 border ${errors.phone ? 'border-red-500' : 'border-stone-300'} rounded focus:ring-1 focus:ring-amber-700 focus:outline-none`}
                         />
                         {errors.phone && <p className="text-red-500 text-[11px] mt-1">{errors.phone}</p>}
@@ -236,7 +207,7 @@ export default function Contact() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
                         <label className="block font-semibold text-stone-700 mb-1">
-                          Email Address
+                          Email Id
                         </label>
                         <input
                           type="email"
@@ -263,21 +234,21 @@ export default function Contact() {
                               {p.name}
                             </option>
                           ))}
-                          <option value="General Marble & Granite Order">General Marble & Granite Order</option>
-                          <option value="Bulk Tiles Inquiry">Bulk Tiles Inquiry</option>
+                          <option value="General Marble & Granite Order">General Marble &amp; Granite Order</option>
+                          <option value="Full Body Tiles Inquiry">Full Body Tiles Inquiry</option>
                         </select>
                       </div>
                     </div>
 
                     <div>
                       <label className="block font-semibold text-stone-700 mb-1">
-                        Message / Project Specifications
+                        Additional Detail / Quantity &amp; City
                       </label>
                       <textarea
                         rows={4}
                         value={formData.message}
                         onChange={e => setFormData({ ...formData, message: e.target.value })}
-                        placeholder="Please mention your approximate area (sq ft), application (kitchen, flooring, exterior), or specific finishes..."
+                        placeholder="Please mention quantity, unit, city/state, or specific stone requirements..."
                         className="w-full p-2.5 border border-stone-300 rounded focus:ring-1 focus:ring-amber-700 focus:outline-none"
                       />
                     </div>
@@ -287,7 +258,7 @@ export default function Contact() {
                         type="submit"
                         className="btn-modern btn-modern-primary w-full font-bold py-3.5 uppercase tracking-wider text-xs flex items-center justify-center gap-2"
                       >
-                        <Send size={15} /> Submit Inquiry
+                        <Send size={15} /> Send Inquiry
                       </button>
                     </div>
                   </form>
@@ -297,43 +268,24 @@ export default function Contact() {
           </div>
 
           {/* Google Maps Location Section */}
-          <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div className="bg-white p-6 rounded-sm border border-stone-200 shadow-sm">
-              <div className="flex items-center gap-2 mb-4">
-                <MapPin size={20} className="text-amber-700" />
-                <h3 className="font-bold text-stone-900 text-base">Head Office (H.O) – Thadagam Road, Coimbatore</h3>
-              </div>
-              <div className="w-full h-72 rounded overflow-hidden bg-stone-100 border border-stone-200">
-                <iframe
-                  title="Kovai Marbles & Stones Head Office Location"
-                  src="https://maps.google.com/maps?q=360/2,+Thadagam+Road,+Coimbatore+641025&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-              </div>
+          <div className="mt-12 bg-white p-6 rounded-sm border border-stone-200 shadow-sm">
+            <div className="flex items-center gap-2 mb-4">
+              <MapPin size={20} className="text-amber-700" />
+              <h3 className="font-bold text-stone-900 text-base">
+                Showroom Location – Sf.No.360/2, Near J.M Hospital, Thadagam Road, Edayarpalayam, Coimbatore - 641025
+              </h3>
             </div>
-
-            <div className="bg-white p-6 rounded-sm border border-stone-200 shadow-sm">
-              <div className="flex items-center gap-2 mb-4">
-                <MapPin size={20} className="text-amber-700" />
-                <h3 className="font-bold text-stone-900 text-base">Branch Showroom – Avinashi Road, Neelambur</h3>
-              </div>
-              <div className="w-full h-72 rounded overflow-hidden bg-stone-100 border border-stone-200">
-                <iframe
-                  title="Kovai Marbles & Stones Neelambur Branch Location"
-                  src="https://maps.google.com/maps?q=552/1,+Avinashi+Road,+Neelambur,+Coimbatore+641062&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-              </div>
+            <div className="w-full h-80 rounded overflow-hidden bg-stone-100 border border-stone-200">
+              <iframe
+                title="Kovai Marbles Granites Location"
+                src="https://maps.google.com/maps?q=Sf.No.360/2,+Near+J.M+Hospital,+Thadagam+Road,+Edayarpalayam,+Coimbatore+641025&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
         </div>

@@ -53,15 +53,11 @@ export default function Header() {
       {/* Top bar */}
       <div className="bg-stone-800 text-white py-1.5 px-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center text-sm">
-          <span className="hidden md:block text-stone-300">Premium Marble, Granite & Tile Supplier in Coimbatore</span>
+          <span className="hidden md:block text-stone-300">KOVAI MARBLES GRANITES · GST: 33AEAPA8985N1Z5</span>
           <div className="flex items-center gap-4">
-            <a href="tel:+9193442 33925" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
+            <a href="tel:07313726756" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
               <Phone size={13} />
-              <span>+91  93442 33925</span>
-            </a>
-            <a href="tel:+919363102142" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
-              <Phone size={13} />
-              <span>+91 93631 02142</span>
+              <span>07313726756</span>
             </a>
           </div>
         </div>
@@ -77,7 +73,7 @@ export default function Header() {
             </div>
             <div>
               <div className="font-bold text-gray-900 text-lg leading-tight">Kovai Marbles</div>
-              <div className="text-amber-700 text-sm font-medium leading-tight">& Granites</div>
+              <div className="text-amber-700 text-sm font-medium leading-tight">Granites</div>
             </div>
           </Link>
 

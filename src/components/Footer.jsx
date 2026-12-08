@@ -108,23 +108,23 @@ export default function Footer() {
             <li className="flex gap-3">
               <MapPin size={16} className="text-amber-500 mt-0.5 shrink-0" />
               <span className="text-gray-400 text-sm leading-relaxed">
-                SF.No.360/2, Near J.M Hospital, Thadagam Road, Edayarpalayam, Coimbatore – 641025, Tamil Nadu, India.
+                Sf.No.360/2, Near J.M Hospital, Thadagam Road, Edayarpalayam, Thadagam Main Road, Coimbatore - 641025, Tamil Nadu, India
               </span>
             </li>
             <li className="flex gap-3">
               <Phone size={16} className="text-amber-500 mt-0.5 shrink-0" />
               <div className="text-sm">
-                <a href="tel:+919344233925" className="block text-gray-400 hover:text-amber-400 transition-colors">+91 93442 33925</a>
-                <a href="tel:+919363102142" className="block text-gray-400 hover:text-amber-400 transition-colors">+91 93631 02142</a>
+                <a href="tel:07313726756" className="block text-gray-400 hover:text-amber-400 transition-colors">07313726756</a>
+                <span className="block text-gray-500 text-xs mt-0.5">Mr. Abhishek Mehta (CEO)</span>
               </div>
             </li>
             <li className="flex gap-3">
               <Clock size={16} className="text-amber-500 mt-0.5 shrink-0" />
-              <span className="text-gray-400 text-sm">Mon–Sat: 9:00 AM – 7:00 PM</span>
+              <span className="text-gray-400 text-sm">Accepts only Domestic inquiries</span>
             </li>
           </ul>
           <div className="mt-5 text-xs text-gray-500">
-            <span className="font-medium text-gray-400">GST No:</span> 33AEAPA8985N1Z5
+            <span className="font-medium text-gray-400">GST:</span> 33AEAPA8985N1Z5
           </div>
         </div>
       </div>

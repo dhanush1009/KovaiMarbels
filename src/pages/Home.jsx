@@ -91,20 +91,20 @@ export default function Home() {
             {/* Text description */}
             <ScrollReveal variant="right" className="lg:col-span-7 space-y-5">
               <div className="inline-flex items-center gap-2 text-amber-700 font-semibold text-xs uppercase tracking-widest">
-                <Building2 size={16} /> About Kovai Marbles &amp; Granites
+                <Building2 size={16} /> About Kovai Marbles Granites
               </div>
 
               <TextAnime
-                text="Established in 1999 – Trusted Trader, Wholesaler & Supplier of Natural Stones"
-                className="text-3xl sm:text-4xl font-extrabold text-stone-900 tracking-tight leading-tight"
+                text="Crafting Luxury with Statuario Soft, Alexa Calcutta, Breccia Atlanta, Calcutta Brera Gold, Coin Black, S White, and Sira Grey Redefines Elegance."
+                className="text-2xl sm:text-3xl font-extrabold text-stone-900 tracking-tight leading-tight"
               />
 
-              <p className="text-stone-700 text-base leading-relaxed">
-                Founded in <strong>1999</strong>, <strong>Kovai Marbles Granites</strong> has grown into a leading and reputed trader, wholesaler, retailer and supplier in Coimbatore, Tamil Nadu. Under the leadership of <strong>Mr. Abhishek Mehta (CEO)</strong>, our firm delivers uncompromising stone solutions for contemporary and traditional architectures.
+              <p className="text-stone-700 text-sm sm:text-base leading-relaxed">
+                <strong>Kovai Marbles Granites</strong> stands as a trusted name when it comes to elegant and enduring surface solutions. As a trader, wholesaler, retailer, and supplier, the company brings together premium aesthetics and unmatched functionality in every product offering. From the classic beauty of statuario soft full body slab to the refined matte finish of alexa calcutta matt full body tile, breccia atlanta full body tiles, and calcutta brera gold full body tile, each piece reflects a dedication to quality, design, and durability.
               </p>
 
               <p className="text-stone-600 text-sm leading-relaxed">
-                We supply an extensive portfolio of <strong>polished granite slabs, rough granite, Indian &amp; imported marble, full-body tiles, and specialized outdoor tiles</strong>. Sourced meticulously from top quarries across the country, our materials ensure remarkable durability, distinct color consistency, and superior surface finishes.
+                Special attention is given to solutions that serve both indoor and outdoor environments, such as statuario soft balcony tiles, coin black granite tile, s white polished granite slab, and sira grey granite. Though not a manufacturer, strong partnerships with top-tier producers ensure the supply chain remains robust and reliable. Every tile and slab undergoes a meticulous selection process to meet exacting standards.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
